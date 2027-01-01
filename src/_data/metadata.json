@@ -1,5 +1,6 @@
 {
   "title": "Northbound Records",
   "description": "An independent record label — releases, tour dates, and news.",
-  "language": "en"
+  "language": "en",
+  "socialImage": "/img/social-card.jpg"
 }
