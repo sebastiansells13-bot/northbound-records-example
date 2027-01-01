@@ -25,7 +25,9 @@ since there's no real music here to have cover art for in the first place.
 
 `src/tour.njk` + `src/_includes/js/tour-countdown.js` — each show's "in X days Y
 hours" readout is computed client-side from the actual date, updating every minute,
-no library. Server-rendered list (dates come from `src/_data/tour.json`), same
+no library. A show drops off the list the day after it happens, and a message appears
+once none are left, so add new dates to keep the demo populated.
+Server-rendered list (dates come from `src/_data/tour.json`), same
 "avoid JS-injecting the DOM" approach as `terra-and-table-example`'s box builder.
 
 ## Local development
