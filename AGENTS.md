@@ -6,8 +6,8 @@ Instructions for AI coding assistants working in this repo.
 
 - **Dev**: `npm start` (Eleventy with hot reload at http://localhost:8080/)
 - **Build**: `npm run build` → `docs/`
-- **CI build**: `npm run build:ci` (adds `scripts/optimize-media.mjs`, a no-op here
-  since this site has no raster images — cover art is CSS)
+- **CI build**: `npm run build:ci` (adds `scripts/optimize-media.mjs`, little to do here:
+  the only raster image is `img/social-card.jpg`, the link preview — cover art is CSS)
 
 ## Architecture
 
